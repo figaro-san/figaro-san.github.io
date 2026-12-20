@@ -2,7 +2,7 @@
 date = 2025-08-27
 title = "Seccamp 2025, CDI workshop"
 [taxonomies]
-tags = ["Others", "CTF", "Trip"]
+tags = ["CTF", "Travel"]
 +++
 
 ## これは何

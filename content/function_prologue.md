@@ -2,7 +2,7 @@
 date = 2023-07-09
 title = "関数のプロローグについて"
 [taxonomies]
-tags = ["Pwn", "Asm", "C"]
+tags = ["LowLevel"]
 +++
 
 # 関数のプロローグについて

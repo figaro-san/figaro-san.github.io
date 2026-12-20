@@ -436,7 +436,7 @@ Dump of assembler code for function setcontext:
              * we need to flush the rest of the packet if necessary. */
 ```
 
-これらを総合して作成したExploitは下記の通りである。`free()`はおそらく接続を切れば走ると思われたためである。実行の際には`/home/<user>/flag.txt`を擬似的に配置して、`nc -nlvp 20000`で通信を待ち受け、またlibc baseもgdbから取得している。
+これらを総合して作成したExploitは下記の通りである。`free()`はおそらく接続を切れば走ると仮定した。実行の際には`/home/<user>/flag.txt`を擬似的に配置して、`nc -nlvp 20000`で通信を待ち受け、またlibc baseもgdbから取得している。
 ```python
 def exploit():
 	conn.remote("localhost", 5566)
@@ -625,11 +625,6 @@ def main():
 
 if __name__ == "__main__":
     main()
-```
-
-フラグは下記の通りであった。
-```
-FLAG{ASLR_1s_us3l3ss_0n_f0rk_d43m0n}
 ```
 
 ## 5. 余談

@@ -70,7 +70,7 @@ Qjfs%rjfy%fsi%knxm
 
 以下が当該処理とそのアドレスになります。
 
-{{ image(src="/C2C_CTF_Images/huskyhungry_ghidra.png", alt="huskyhungry_ghidra", position="center") }}
+![huskyhungry_ghidra](/C2C_CTF_Images/huskyhungry_ghidra.png)
 
 ESIとRDIを設定させるためにも0x0040189bにRIPを設定すれば良いと分かります。おさらいですが、処理のフローとしては
 - 入力
@@ -96,7 +96,7 @@ Umm, hooman… not that park! It's boring, no good sniffs, and no fun friends to
 
 さらにはstringsしてみるとまたUPXで圧縮されていたので解凍します(上書き以下略)。解凍したら得られた文字列を参照している処理をGhidraで見てみましょう。
 
-{{ image(src="/C2C_CTF_Images/huskywalk_ghidra.png", alt="huskywakl_ghidra", position="center") }}
+![huskywakl_ghidra](/C2C_CTF_Images/huskywalk_ghidra.png)
 
 !? フラグ見えてるやんけ! というわけでフラグは`c2c_ctf{Qv7T8bWcY3nR}`です。なお後で気づきましたが、`Carter Playground`が期待する正しい入力で、その場合にフラグが出力されるようでした。
 
@@ -109,7 +109,7 @@ Hooman, I appreciate the effort, but... um, what is this? It doesn't squeak, it 
 ```
 はい、正しい入力を渡しましょう。案の定stringsしてUPXで解凍で、該当処理をGhidraで解析します。
 
-{{ image(src="/C2C_CTF_Images/huskyplay_ghidra.png", alt="huskyplay_ghidra", position="center") }}
+![huskyplay_ghidra](/C2C_CTF_Images/huskyplay_ghidra.png)
 
 やることは同じです。正しい入力なんて考えていられないのでGDBでジャンプします。はいフラグ`c2c_ctf{qxoPvvViujwagNRl}`
 
@@ -139,7 +139,7 @@ Yay! You did it! I made it out of the maze, all thanks to you! You're the best! 
 
 実行したときに見えた文字列と、おそらく正解したときに出現する文字列があるようです。これら文字列を元にGhidraを使って、文字列を参照している関数などを検索してみます。(というかシンボルが残っているのでmainがghidraから探せるはずでもあります)
 
-{{ image(src="/C2C_CTF_Images/huskyrescue_ghidra_1.png", alt="huskyrescue_ghidra", position="center") }}
+![huskyrescue_ghidra](/C2C_CTF_Images/huskyrescue_ghidra_1.png)
 
 ありました。上の文字列は実行したときに見える説明と入力を促すテキストであり、下のテキストはおそらく正解した際に出力されるテキストであるということが推測できます。
 

@@ -11,7 +11,7 @@ tags = ["Network"]
 ---
 
 # 我が家のネットワーク図(やっつけ仕事)
-{{ image(src="/home_network/network.png", alt="network", position="center") }}
+![network](/home_network/network.png)
 
 
 我が家はアパートの一室であり、NATとかIPマスカレードとかでグローバルIPをローカルIPに一対多で対応させている(はず)。部屋ごとにネットワークが別れているとかそういうわけでもなく、アパートのヤマハルータが一つのネットワークを形成している。

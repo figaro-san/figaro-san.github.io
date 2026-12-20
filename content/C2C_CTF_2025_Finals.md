@@ -2,7 +2,7 @@
 date = 2025-07-30
 title = "C2C CTF Finals 2025 in Boston"
 [taxonomies]
-tags = ["CTF", "Trip"]
+tags = ["CTF", "Travel"]
 +++
 
 ## これは何
@@ -13,110 +13,110 @@ EDT(米国東部標準-夏時間)の7/6から7/10までに開催されたC2C CTF
 私が住む群馬県前橋市から東京を経由して成田国際空港へと移動し、次に成田からカナダのケベック州にあるモントリオール国際空港を経由して、アメリカのローガン国際空港へと到着した。この過程を書いていく。なお、私は私の他に2人(後輩+先輩)とともにC2C CTFに出場した。  
 
 まずは電車に4時間ほど乗って成田空港へと到着した。下の写真はチェックインカウンターの写真であり、ここでチェックインと荷物の預け入れを行った。    
-{{ image(src="/C2C_CTF_2025_Finals/7-6/1.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-6/1.jpg)  
 
 次にセキュリティチェックを通過し、最後に出国審査(秒で通過)を受けて登場ゲートへと進んだ。  
-{{ image(src="/C2C_CTF_2025_Finals/7-6/2.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-6/2.jpg)  
 
 ゲートからの外の景色。  
-{{ image(src="/C2C_CTF_2025_Finals/7-6/3.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-6/3.jpg)  
 
 ゲート到着から1、2時間ほどしていよいよ搭乗が開始されたため乗り込む。  
-{{ image(src="/C2C_CTF_2025_Finals/7-6/4.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-6/4.jpg)  
 
 いよいよ飛行が開始された。機体の推進力と離陸したことをもろに感じた。その後は  
 食事 -> かなりの暇 -> 食事 -> モントリオール国際空港へと到着である。  
 
 謎の機内食。  
-{{ image(src="/C2C_CTF_2025_Finals/7-6/5.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-6/5.jpg)  
 
 最初の食事の後は本当に暇だった。機内に備え付けのWifiがあったが、30カナダドル程度をクレジットカードで支払わなければ人権が得られなかった。が、私のクレカはナンバーレスであり、そのナンバーはネットワークにつながっていないといけないアプリからしか見れなかった。詰みである。
 
 はい、カナダ上空。
-{{ image(src="/C2C_CTF_2025_Finals/7-6/6.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-6/6.jpg)  
 
 はい、モントリオール国際空港へ到着。
-{{ image(src="/C2C_CTF_2025_Finals/7-6/7.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-6/7.jpg)  
 
 飛行機を降りてConnectionsへと向かう。
-{{ image(src="/C2C_CTF_2025_Finals/7-6/8.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-6/8.jpg)  
 
 ここで、カナダではなくUSのPreclearanceが存在しており、ここで「What is your purpose of your visit?」を聞かれて感動。  
 
 そのままセキュリティと入国審査をクリアしたら次の飛行機へと搭乗する。
-{{ image(src="/C2C_CTF_2025_Finals/7-6/9.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-6/9.jpg)  
 
 途中の景色が本当に綺麗だった。
-{{ image(src="/C2C_CTF_2025_Finals/7-6/10.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-6/10.jpg)  
 
 ボストンへ到着した。適当に空港を歩いて荷物を受け取り、近くに併設されているタクシー乗り場へと向かう。ここで、空港からホテルまでのタクシーに乗った。  
-{{ image(src="/C2C_CTF_2025_Finals/7-6/11.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-6/11.jpg)  
 
-{{ image(src="/C2C_CTF_2025_Finals/7-6/14.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-6/14.jpg)  
 
 初めてこの目でアメリカを見たが、想像通りの小汚さと臭さだった。何と言っても小汚い。この後の日程全てを通してもやはり小汚く臭かったことを覚えている。
-{{ image(src="/C2C_CTF_2025_Finals/7-6/12.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-6/12.jpg)  
 
 タクシー車内。
-{{ image(src="/C2C_CTF_2025_Finals/7-6/13.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-6/13.jpg)  
 
 ホテルへ到着した。私がホテルの写真を取り忘れていたため、室内からの写真を貼っておく。
-{{ image(src="/C2C_CTF_2025_Finals/7-6/15.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-6/15.jpg)  
 
 
 ## 7/7 (2日目)
 良い景色から一日が始まる。  
 
-{{ image(src="/C2C_CTF_2025_Finals/7-7/1.jpg", position="center") }}
+![](/C2C_CTF_2025_Finals/7-7/1.jpg)
 
 ここから飯を食いに行った。  
 East Village - 17th Floor に行けば良いとのことなので向かった。  
 道中の写真は以下。  
 
 都会的な感じ  
-{{ image(src="/C2C_CTF_2025_Finals/7-7/2.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-7/2.jpg)  
 
 建設途中  
-{{ image(src="/C2C_CTF_2025_Finals/7-7/3.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-7/3.jpg)  
 
 小汚い路地  
-{{ image(src="/C2C_CTF_2025_Finals/7-7/4.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-7/4.jpg)  
 
 
 このような場所を通って会場に到着した。というか暑い。日本みたいに湿気がないと思いきやこの日は一日中あった。  
-{{ image(src="/C2C_CTF_2025_Finals/7-7/5.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-7/5.jpg)  
 
 ここで朝食も摂った。  
-{{ image(src="/C2C_CTF_2025_Finals/7-7/6.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-7/6.jpg)  
 
 次によく分からないオープニングセレモニーを聞く。全てが英語過ぎて本当に何も分からなかった。  
 (実際には聞こえなくも無いが理解できないみたいな感じだった。)  
-{{ image(src="/C2C_CTF_2025_Finals/7-7/7.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-7/7.jpg)  
 
 なお、ここは17階なのでここからの眺めは素晴らしいものだった。
-{{ image(src="/C2C_CTF_2025_Finals/7-7/8.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-7/8.jpg)  
 
 私達以外にも日本人が参加しており、一緒に写真を撮った。左3人が群馬大学からであり、右1人が九州大学、残りは慶応からの参加となっていた。~~セキュリティの界隈は狭い。~~  
-{{ image(src="/C2C_CTF_2025_Finals/7-7/12.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-7/12.jpg)  
 
 
 この後はチーム分けが行われた後、チームの顔合わせがあったが、またしても英語が聞き取れない問題が浮上。実際のところは聞こえるし返せるが、おぼつかないということが多かった。  
 これで午前中のスケジュールが終了したため、 次は The Eatery at Stetson East - Stetson Hall に移動して昼食を摂った。  
 
 移動中に見たCTFのホストであるNortheastern University。  
-{{ image(src="/C2C_CTF_2025_Finals/7-7/9.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-7/9.jpg)  
 
 飯  
-{{ image(src="/C2C_CTF_2025_Finals/7-7/10.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-7/10.jpg)  
 
 店内の様子  
-{{ image(src="/C2C_CTF_2025_Finals/7-7/11.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-7/11.jpg)  
 
 昼食後はEXP Buildingに移動して、スポンサーであるpalo altoの爆笑宣伝を聞かされ、謎の簡単なコンペティションが開催されたが本当に意味が分からなかった。  
 なんかpalo altoの商品の宣伝を聞かされた上で、謎にチームごとにアイデアを出して発表するとかいう地獄の時間がそこにはあった。  
 
 そのときの様子。画面右の男は Nathan で、予選を1位で通過したらしい。(インドネシア出身)  
-{{ image(src="/C2C_CTF_2025_Finals/7-7/13.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-7/13.jpg)  
 
 ちなみに、私はラップトップにベタベタステッカーを貼ることを好まない。  
 
@@ -137,10 +137,10 @@ East Village - 17th Floor に行けば良いとのことなので向かった。
 今日がCTF当日(9am-9pm)。朝に The Eatery at Stetson East - Stetson Breakfast に向かって食事を摂る。この日は新しいチームのメンバーと顔を合わせるために、朝食時に集合することになった。
 
 その前に、洗剤を切らしていたため、近くの薬局へと移動して洗剤を購入。  
-{{ image(src="/C2C_CTF_2025_Finals/7-8/2.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-8/2.jpg)  
 
 そして集合場所はここ。  
-{{ image(src="/C2C_CTF_2025_Finals/7-8/1.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-8/1.jpg)  
 
 この後はただのCTFだった。私以外が優秀過ぎて、さらにはBinexpの全6問のうち3問しか解けていなかったことでとてつもないお荷物となっていた。  
 競技時間は12時間と割合短いのだが、私にとってはとても長かった。なぜなら、私は普段
@@ -152,40 +152,40 @@ East Village - 17th Floor に行けば良いとのことなので向かった。
 みたいな逃げをよくやっていたのだが、私が所属するチームは12時間ぶっ通しで集中し続けていたため、本当にキツかった。なおCTFのwriteupはここに書くか、別のページに切り出すか考えている。  
 
 昼食は摂っていなかったため、夜に Five Guys でバカ油まみれなハンバーガーを食べる。ポテトは一番小さいサイズで注文したのだが、ここは日本ではなかった。  
-{{ image(src="/C2C_CTF_2025_Finals/7-8/3.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-8/3.jpg)  
 
 夜景。
-{{ image(src="/C2C_CTF_2025_Finals/7-8/4.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-8/4.jpg)  
 
 チームメンバーの集合写真。
-{{ image(src="/C2C_CTF_2025_Finals/7-8/5.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-8/5.jpg)  
 
 
 ## 4日目
 この日は本当にただの旅行だった。まずは最初にAlumni Center - 6th Floorでpalo altoの偉い人の、サイバーセキュリティにおけるキャリアパスみたいな話がされるが、当然理解できていない。  
-{{ image(src="/C2C_CTF_2025_Finals/7-9/1.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-9/1.jpg)  
 
 話が終わると謎のグッズを渡されるが、本当に要らない。ボールとかあったし犬だと思われている説が微レ存。ありがたいお話が終わった後はBoston Duck Toursとかいうツアーに参加した。謎の水陸両用車が登場し、これに乗ってボストンの陸と水上を案内される。  
-{{ image(src="/C2C_CTF_2025_Finals/7-9/2.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-9/2.jpg)  
 
 ツアーの終着点がこの日の昼食を提供してくれるレストランとなっていたが、地味に高級感が溢れていて尻込みした。  
-{{ image(src="/C2C_CTF_2025_Finals/7-9/3.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-9/3.jpg)  
 
 昼食。
-{{ image(src="/C2C_CTF_2025_Finals/7-9/4.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-9/4.jpg)  
 
 この後は一応の予定があったが任意だったために適当に散歩した。というかMITを見てきた。なお、道中に無印良品があって日本を感じてしまった。迫真の「MUJI」である。  
-{{ image(src="/C2C_CTF_2025_Finals/7-9/5.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-9/5.jpg)  
 
-{{ image(src="/C2C_CTF_2025_Finals/7-9/6.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-9/6.jpg)  
 
 謎の教会を添えて。  
-{{ image(src="/C2C_CTF_2025_Finals/7-9/7.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-9/7.jpg)  
 
 謎の教会やMUJI、デカイ橋を超えるとMITが待ち構えている。  
-{{ image(src="/C2C_CTF_2025_Finals/7-9/8.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-9/8.jpg)  
 
-{{ image(src="/C2C_CTF_2025_Finals/7-9/9.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-9/9.jpg)  
 
 これだけ見るとデカくて趣のある建物だが、奥へ進むとガラス張りの研究室のような部屋がいくつも並ぶようになり、その中には大量の機材が置かれていてテンションが上がった。正直、MITに限らずデカくてサービスや様々な施設が充実している大学に進学すればよかったと思う。  
 
@@ -200,13 +200,13 @@ East Village - 17th Floor に行けば良いとのことなので向かった。
 というあまりにも羨ましい環境だった。なお、そのような環境に進めるだけの学力は無い。  
 
 この後は夕食を摂ってホテルへと帰った。食事場でNathanと遭遇し写真を撮る。  
-{{ image(src="/C2C_CTF_2025_Finals/7-9/10.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-9/10.jpg)  
 
 ## 5日目
 5日目に結果発表と表彰が行われた。そして我々のチームはは2位だった。個人的には1位を取れていてもおかしくない点数だったため、正直1位だろうと高を括っていたのだが、2位だった。チームの中で私の点数だけがかなり低いので、お荷物すぎると言うかどう考えても私がボトルネックなのが露呈してまずい。一応言い訳はある。私が担当したBinary Exploitationにおいて1問だけ、全体でも1人しか正解出来なかった問題があった。これを回答できなくても耐えである。(私はさらに+1問回答出来なかったが...)まあ良い。どうせ今回の渡航においてCTFなど飾りであり、渡航のための言い訳である。  
 
 なお、2位のチームにはにはメンバー1人ごとに$750(白い封筒)と、トロフィーが送られた。
-{{ image(src="/C2C_CTF_2025_Finals/7-10/18.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-10/18.jpg)  
 
 1位が取れず悔しいが、所詮CTFなど飾りである。私は人生初の
 - アメリカ(ボストン)での生活
@@ -219,53 +219,53 @@ East Village - 17th Floor に行けば良いとのことなので向かった。
 結局、カードを持っていたルームメイト(後輩)に荷物を取ってきてもらう。面倒くせぇな。一生恨むぞ。気を取り直して今日宿泊する宿へと向かう。
 
 The Revolution Hotel これがこの日宿泊したホテルである。  
-{{ image(src="/C2C_CTF_2025_Finals/7-10/1.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-10/1.jpg)  
 
 外の写真のとり方が悪かったが、内装の写真からかなり洒落ているホテルだと分かると思う。  
-{{ image(src="/C2C_CTF_2025_Finals/7-10/2.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-10/2.jpg)  
 
-{{ image(src="/C2C_CTF_2025_Finals/7-10/3.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-10/3.jpg)  
 
 ホテルで部屋に荷物を置いたら、昼食のためにメキシコ料理屋へと向かった。  
-{{ image(src="/C2C_CTF_2025_Finals/7-10/4.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-10/4.jpg)  
 
 私は良く分からないタコスを2つ注文したが、サイズの小ささに驚いた。アメリカなら大体全部デカイだろみたいな気持ちで注文したら、バカみたいに小さかった。  
-{{ image(src="/C2C_CTF_2025_Finals/7-10/5.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-10/5.jpg)  
 
 私の席は入口が目の前というトンデモ設計で、店内に鳥が侵入してきていて駄目だった。
-{{ image(src="/C2C_CTF_2025_Finals/7-10/6.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-10/6.jpg)  
 
-{{ image(src="/C2C_CTF_2025_Finals/7-10/7.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-10/7.jpg)  
 
 食事が終わった後はBoston Tea Party Museumに向かった。向かうためには鉄道及びBack Bay駅を利用したが、汚くてまた駄目だった。  
-{{ image(src="/C2C_CTF_2025_Finals/7-10/8.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-10/8.jpg)  
 
 グリーン車みたいな通常の車列。
-{{ image(src="/C2C_CTF_2025_Finals/7-10/9.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-10/9.jpg)  
 
 列車でSouth Stationまで向かい、後は徒歩でMuseumまで向かった。
-{{ image(src="/C2C_CTF_2025_Finals/7-10/10.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-10/10.jpg)  
 
 
 向かう途中でカフェに入り緑茶を注文した。なぜかレモンが入っており横転。洒落ているとでも思ったのだろうか。
-{{ image(src="/C2C_CTF_2025_Finals/7-10/11.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-10/11.jpg)  
 
 Boston tea Party Museumにやってきた。ここでは教科書で一度は聞いたことがあるであろうあのボストン茶会事件を扱った博物館である。その時代に即した演技をする人が案内をしていたのだが、英語が地味に古い+早口であえなく撃沈。何も聞こえなかったため、正直楽しくなかった。最後に土産として謎の紅茶のパックと羽ペンとかいう絶対要らない物を買ってしまった。  
-{{ image(src="/C2C_CTF_2025_Finals/7-10/12.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-10/12.jpg)  
 
 次はチャイナタウンへと向かった。今回の渡航では、一生「Divisionで見たことある」としか言っておらず、実際ここもDivisionに出てきたようなチャイナタウンだった。(The Division 2のDLCで行けるNewyorkの右上にこのようなチャイナタウンがある)
-{{ image(src="/C2C_CTF_2025_Finals/7-10/13.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-10/13.jpg)  
 
 そして、我々は見つけてしまったのである。そう「寿司」を。ここはアメリカなので、勿論出てくるのは勿論寿司の味がしない、何なら寿司とも言えないロールである。私達はこれを買ってしまった。なお店主は中国人だった。お察しである。  
-{{ image(src="/C2C_CTF_2025_Finals/7-10/15.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-10/15.jpg)  
 
 我々はここでダイナマイトロールを注文した。本当に意味わからないし爆笑である。なお、不味くは無かった。  
-{{ image(src="/C2C_CTF_2025_Finals/7-10/14.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-10/14.jpg)  
 
 チャイナタウンを散策した後は一度ホテルへ戻り、再度外出して夕食を取った。店名を忘れたが、BBQの店であったはずで、はじめてブリスケットを食べた。
-{{ image(src="/C2C_CTF_2025_Finals/7-10/16.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-10/16.jpg)  
 
-{{ image(src="/C2C_CTF_2025_Finals/7-10/17.jpg", position="center") }}  
+![](/C2C_CTF_2025_Finals/7-10/17.jpg)  
 
 食事が終われば後はホテルに再度戻って適当にジムへ行って寝た。が、この日の終わりにかなり酷いことを言われたことを覚えている。それではどうぞ。  
 
